@@ -171,3 +171,19 @@ Vytvořeno podle technického zadání pro agregaci místních kulturních akcí
 
 ## Kontakt
 [Vaše kontaktní informace]
+
+---
+
+## Technické informace
+
+_Doplněno při auditu dokumentace 2026-12-14 (ověřeno ze stromu repozitáře, jazyků a workflow na GitHubu)._
+
+- **Repozitář:** [RaviSileb/Funagg](https://github.com/RaviSileb/Funagg) · viditelnost PUBLIC · výchozí větev `master` · poslední push 2026-10-25
+- **Jazyky:** neuvedeny (data/dokumentace)
+- **Velikost:** 22 souborů · 1 commitů · 113 kB
+- **Struktura (kořen):** `.gitignore`, `.idea`, `API_INTEGRATION.md`, `README.md`, `TECHNICAL_SPECIFICATION.md`, `build.gradle.kts`, `gradle.properties`, `gradlew`, `gradlew.bat`, `settings.gradle.kts`; klíčové soubory: `build.gradle.kts`, `settings.gradle.kts`.
+- **Sestavení a spuštění:** V repu je Gradle wrapper a konfigurace, ale bez zdrojového kódu aplikace — sestavení aplikace v této revizi nelze ověřit (viz poznámka z auditu).
+- **CI:** žádný GitHub Actions workflow v repu
+- **Testy:** v repu nebyly nalezeny testovací soubory; ověření běží případně jen přes CI workflow.
+- **Konfigurace a bezpečnost:** Konfigurace a tajemství patří do proměnných prostředí / GitHub Secrets, nikdy do commitu.
+- **Poznámka z auditu:** README výše popisuje Kotlin/Compose aplikaci, ale strom repa v této revizi neobsahuje zdrojový kód aplikace (jen obal/dokumentaci) — popis proto berte jako návrh, ne stav buildu.
